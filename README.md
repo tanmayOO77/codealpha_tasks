@@ -18,3 +18,22 @@ python hangman.py
 - Limits the player to 6 wrong guesses
 - Input validation (single alphabetic characters only)
 - Prevents duplicate guesses
+
+## Task 2: Stock Portfolio Tracker
+A command-line stock portfolio tracker built in Python.
+
+**How to run:**
+```bash
+cd Task2_StockPortfolioTracker
+python stock_portfolio.py
+```
+
+**Features:**
+- Predefined stock prices (AAPL, TSLA, GOOGL, MSFT, AMZN)
+- Add multiple stocks with quantities to your portfolio
+- Calculates total investment cost
+- Displays a detailed portfolio summary
+- Option to save portfolio summary to a text file
+- Input validation for stock names and quantities
+
+## Task 3: *(Coming Soon)*
