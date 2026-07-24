@@ -18,7 +18,3 @@ python hangman.py
 - Limits the player to 6 wrong guesses
 - Input validation (single alphabetic characters only)
 - Prevents duplicate guesses
-
-## Task 2: *(Coming Soon)*
-
-## Task 3: *(Coming Soon)*
