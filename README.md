@@ -36,4 +36,18 @@ python stock_portfolio.py
 - Option to save portfolio summary to a text file
 - Input validation for stock names and quantities
 
-## Task 3: *(Coming Soon)*
+## Task 3: Basic Chatbot
+A simple rule-based chatbot built in Python.
+
+**How to run:**
+```bash
+cd Task3_BasicChatbot
+python chatbot.py
+```
+
+**Features:**
+- Responds to greetings (hello, hi)
+- Answers basic questions (how are you, your name)
+- Keyword-based response matching
+- Type 'bye' to end the conversation
+
